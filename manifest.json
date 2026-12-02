@@ -1,0 +1,18 @@
+{
+  "name": "Synchronomètre 13 Lunes",
+  "short_name": "13 Lunes",
+  "description": "Horloge du temps naturel — 13 Lunes du Synchronomètre",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020010",
+  "theme_color": "#020010",
+  "lang": "fr",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
